@@ -151,6 +151,6 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Destiny 2 · Updated 2026-12-30 · Shared under the MIT License*
+*Destiny 2 · Updated 2026-12-31 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-30 -->
+<!-- last reviewed 2026-12-31 -->
